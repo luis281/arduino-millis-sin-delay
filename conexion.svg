@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" font-family="Arial, sans-serif">
+<rect width="640" height="360" fill="#f7f9fc"/>
+<rect x="30" y="60" width="200" height="240" rx="10" fill="#1f6fb2"/>
+<text x="130" y="95" fill="#fff" font-size="20" text-anchor="middle" font-weight="bold">Arduino Uno</text>
+<g fill="#fff" font-size="16"><text x="190" y="150">D12</text><text x="190" y="200">D13</text><text x="195" y="250">D2</text><text x="180" y="290">GND</text></g>
+<g stroke="#333" stroke-width="3" fill="none">
+<path d="M230 145 H300"/><rect x="300" y="135" width="60" height="20" fill="#e9d8a6"/><path d="M360 145 H420"/>
+<path d="M230 195 H300"/><rect x="300" y="185" width="60" height="20" fill="#e9d8a6"/><path d="M360 195 H420"/>
+<path d="M230 245 H420"/>
+<path d="M230 285 H560 V145"/><path d="M470 145 H560"/><path d="M470 195 H560"/><path d="M500 245 H560"/>
+</g>
+<circle cx="445" cy="145" r="20" fill="#e63946"/><circle cx="445" cy="195" r="20" fill="#2a9d8f"/>
+<rect x="420" y="232" width="80" height="26" rx="4" fill="#555"/><circle cx="460" cy="245" r="8" fill="#bbb"/>
+<g font-size="14" fill="#222"><text x="305" y="128">220 Ω</text><text x="305" y="178">220 Ω</text><text x="430" y="115">LED A</text><text x="430" y="228">LED B</text><text x="420" y="275">Pulsador</text><text x="565" y="215">GND</text></g>
+<text x="320" y="35" font-size="18" text-anchor="middle" fill="#222" font-weight="bold">millis() sin delay(): dos LED + pulsador</text>
+<text x="320" y="340" font-size="13" text-anchor="middle" fill="#555">Cátodos de los LED y una pata del pulsador a GND · el pulsador usa INPUT_PULLUP</text>
+</svg>
